@@ -1,3 +1,5 @@
+[Choose Language](https://github.com/Masterexa/HoshiyukiToonShader/wiki)
+
 <details><summary>日本語</summary><div>
 
 - [Home](https://github.com/Masterexa/HoshiyukiToonShader/wiki/ホーム)
