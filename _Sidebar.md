@@ -13,6 +13,7 @@
    - シェーダーの一覧
    - [マテリアルプロパティの一覧](https://github.com/Masterexa/HoshiyukiToonShader/wiki/マテリアルプロパティの一覧)
    - [シェーダープロパティとキーワードの一覧](https://github.com/Masterexa/HoshiyukiToonShader/wiki/シェーダープロパティとキーワードの一覧)
+- [更新履歴](https://github.com/Masterexa/HoshiyukiToonShader/wiki/更新履歴)
 
 </div></details>
 
@@ -28,5 +29,6 @@
    - List of shaders
    - List of material properties
    - List of shader properties and keywords
+- Update Logs
 
 </div></details>
