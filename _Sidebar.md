@@ -16,6 +16,6 @@
 
 <details><summary>English</summary><div>
 
-- Home
+- [Home](https://github.com/Masterexa/HoshiyukiToonShader/wiki/Home-Page)
 
 </div></details>
