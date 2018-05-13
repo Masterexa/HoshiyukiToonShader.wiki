@@ -4,6 +4,7 @@
 - Features
 - Installation
 - Tutorials
+   - Setting up a character material
 - Shader Reference
    - List of shaders
    - List of material properties
