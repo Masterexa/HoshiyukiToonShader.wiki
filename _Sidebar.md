@@ -17,5 +17,12 @@
 <details><summary>English</summary><div>
 
 - [Home](https://github.com/Masterexa/HoshiyukiToonShader/wiki/Home-Page)
+- Features
+- Installation
+- Tutorials
+- Shader Reference
+   - List of shaders
+   - List of material properties
+   - List of shader properties and keywords
 
 </div></details>
