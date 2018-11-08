@@ -9,10 +9,8 @@
 - [インストール](https://github.com/Masterexa/HoshiyukiToonShader/wiki/インストール)
 - チュートリアル
    - キャラクターのマテリアル設定
-- シェーダーリファレンス
-   - シェーダーの一覧
-   - [マテリアルプロパティの一覧](https://github.com/Masterexa/HoshiyukiToonShader/wiki/マテリアルプロパティの一覧)
-   - [シェーダープロパティとキーワードの一覧](https://github.com/Masterexa/HoshiyukiToonShader/wiki/シェーダープロパティとキーワードの一覧)
+- [マテリアルリファレンス](https://github.com/Masterexa/HoshiyukiToonShader/wiki/マテリアルリファレンス)
+- [シェーダーリファレンス](https://github.com/Masterexa/HoshiyukiToonShader/wiki/シェーダーリファレンス)
 - [更新履歴](https://github.com/Masterexa/HoshiyukiToonShader/wiki/更新履歴)
 
 </div></details>
@@ -25,10 +23,8 @@
 - Installation
 - Tutorials
    - Setting up a character material
+- Material Reference
 - Shader Reference
-   - List of shaders
-   - List of material properties
-   - List of shader properties and keywords
 - Update Logs
 
 </div></details>
