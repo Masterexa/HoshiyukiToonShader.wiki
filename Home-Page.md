@@ -3,10 +3,7 @@
 # Contents
 - Features
 - Installation
-- Tutorials
-   - Setting up a character material
+- Lighting Guide
+- Material Reference
 - Shader Reference
-   - List of shaders
-   - List of material properties
-   - List of shader properties and keywords
 - Update Logs
